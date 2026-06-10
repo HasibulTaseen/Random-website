@@ -77,4 +77,39 @@
     border-radius: 5px;
     /* box-shadow: 0 4px 8px rgba(0,0,0,0.15); */
 }
+/* cart related style */
+.cart-title{
+    margin-top: 89px;
+    text-align: center;
+    /* width: 262px;
+    height: 70px; */
+    font-weight: 600px;
+    
+}
+.cart-content{
+   width: 329px; 
+    height: 476px;
+    margin-left: 196px;
+    margin-right: 196px;
+    background-color: white;
+    /* box-shadow: 0 4px 8px rgba(0, 0, 0,0.15); */
+    margin-top: 50px;
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 30px;
+
+}
+.cart-items{
+    border: 0.5px solid white;
+            padding: 10px;
+            border-radius: 5px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.15);
+            
+}
+.cart-items img{
+    align-items: center;
+    justify-content: space-between;
+    border: 1px solid white;
+    border-radius: 5px;
+}
 
